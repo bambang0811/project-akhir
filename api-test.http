@@ -1,0 +1,18 @@
+### Test Root Endpoint
+GET http://localhost:3000/
+
+###
+### GET All Laporan
+GET http://localhost:3000/laporan
+
+###
+### POST New Laporan
+POST http://localhost:3000/laporan
+Content-Type: application/json
+
+{
+  "nama": "John Doe",
+  "alamat": "Jl. Contoh No. 123",
+  "jenis": "Plastik",
+  "status": "Menunggu"
+}
